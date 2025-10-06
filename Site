@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Strayz Craze Animal Rescue</title>
+  <meta name="description" content="Strayz Craze Animal Rescue — Temple, GA. TNR, spay & neuter, fostering, and adoptions.">
+  <meta property="og:title" content="Strayz Craze Animal Rescue" />
+  <meta property="og:description" content="Adopt. Foster. Sponsor a Spay. Join our community efforts in Temple, GA." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#ff6b35" />
+  <style>
+    :root {
+      --brand: #ff6b35;     /* bright orange */
+      --brand-dark:#cc552a; 
+      --accent:#3a86ff;     /* friendly blue */
+      --text:#1f2937;       /* slate-800 */
+      --muted:#6b7280;      /* gray-500 */
+      --bg:#fffdf8;         /* warm off-white */
+    }
+    html, body { margin:0; padding:0; font-family: system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji"; color:var(--text); background:var(--bg); }
+    a { color:var(--accent); text-decoration: none; }
+    img { max-width:100%; display:block; }
+    .container { width:min(1100px, 92%); margin:0 auto; }
+    .btn { display:inline-block; padding:.9rem 1.1rem; border-radius:14px; background:var(--brand); color:#fff; font-weight:700; box-shadow:0 8px 20px rgba(255,107,53,.25); transition:.2s transform, .2s box-shadow, .2s background; }
+    .btn:hover { background:var(--brand-dark); transform:translateY(-1px); box-shadow:0 10px 26px rgba(255,107,53,.32); }
+    .btn.alt { background:#111827; }
+    .chip { display:inline-block; padding:.35rem .7rem; background:#fff; border:1px solid #e5e7eb; border-radius:999px; font-size:.85rem; color:#374151; }
+    header.nav { position:sticky; top:0; z-index:50; background:#ffffffea; backdrop-filter: blur(6px); border-bottom:1px solid #f1f5f9; }
+    .nav-row { display:flex; align-items:center; justify-content:space-between; padding:.7rem 0; }
+    .brand { display:flex; align-items:center; gap:.6rem; font-weight:900; letter-spacing:.2px; }
+    .brand .paw { width:28px; height:28px; background:var(--brand); border-radius:8px; display:grid; place-items:center; color:#fff; font-weight:900; }
+    .nav-links { display:flex; gap:1rem; flex-wrap:wrap; }
+    .nav-links a { color:#111827; font-weight:600; padding:.4rem .6rem; border-radius:8px; }
+    .nav-links a:hover { background:#f3f4f6; }
+    .hero { padding:72px 0 36px; background:radial-gradient(1200px 600px at 70% -10%, #ffe6dc 0, transparent 60%), linear-gradient(#fff, #fffdf8); }
+    .hero-grid { display:grid; grid-template-columns:1.1fr .9fr; gap:2rem; align-items:center; }
+    .hero h1 { font-size: clamp(2rem, 3vw + 1rem, 3.2rem); line-height:1.05; margin:.2rem 0 .8rem; }
+    .hero p.lead { font-size:clamp(1.05rem, 1.2vw + .8rem, 1.3rem); color:#374151; }
+    .hero-card { background:#fff; border:1px solid #e5e7eb; border-radius:20px; padding:1rem; box-shadow:0 8px 30px rgba(0,0,0,.06); }
+    .hero-cta { display:flex; gap:.7rem; align-items:center; flex-wrap:wrap; margin-top:1rem; }
+    .grid-3 { display:grid; grid-template-columns: repeat(3, 1fr); gap:1rem; }
+    section { padding:56px 0; }
+    h2 { font-size: clamp(1.6rem, 1.5vw + 1rem, 2rem); margin:0 0 14px; }
+    .card { background:#fff; border:1px solid #e5e7eb; border-radius:16px; padding:1rem; box-shadow:0 8px 30px rgba(0,0,0,.04); }
+    .muted { color:var(--muted); }
+    .stack { display:flex; flex-direction:column; gap:.6rem; }
+    .list { padding-left:1.1rem; }
+    .list li { margin:.35rem 0; }
+    .pillbar { display:flex; gap:.5rem; flex-wrap:wrap; }
+    .banner { background: linear-gradient(90deg, var(--brand), #ffa94d); color:#111; padding:12px 0; font-weight:700; }
+    .banner .container { display:flex; justify-content:center; gap:.6rem; flex-wrap:wrap; align-items:center; }
+    .banner a { color:#111827; text-decoration:underline; font-weight:800; }
+    footer { background:#0b1220; color:#e5e7eb; padding:28px 0; margin-top:42px; }
+    footer a { color:#fbbf24; }
+    .foot-grid { display:grid; grid-template-columns: 1.3fr 1fr; gap:1rem; align-items:center; }
+
+    @media (max-width: 900px) {
+      .hero-grid { grid-template-columns: 1fr; }
+      .grid-3 { grid-template-columns:1fr; }
+      .foot-grid { grid-template-columns:1fr; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Sticky Nav -->
+  <header class="nav">
+    <div class="container nav-row">
+      <div class="brand">
+        <div class="paw" aria-hidden>🐾</div>
+        <div>Strayz Craze</div>
+      </div>
+      <nav class="nav-links">
+        <a href="#adopt">Adopt</a>
+        <a href="#sponsor">Sponsor a Spay</a>
+        <a href="#events">Events</a>
+        <a href="#volunteer">Volunteer</a>
+        <a href="#contact">Contact</a>
+        <a class="btn" href="#donate">Donate</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="chip">Temple, GA • 501(c)(3) community rescue</span>
+        <h1>Adopt. Foster. <span style="color:var(--brand)">Sponsor a Spay.</span> Change a life today.</h1>
+        <p class="lead">Strayz Craze is a volunteer run rescue focused on TNR, spay/neuter access, fostering and loving adoptions. We partner with local vets, shelters, and big hearted neighbors to save pets across West Georgia.</p>
+        <div class="hero-cta">
+          <a class="btn" href="#adopt">See Adoptables</a>
+          <a class="btn alt" href="#sponsor">Sponsor a Spay</a>
+          <span class="muted">or call/text: <a href="tel:000-000-0000">(000) 000 0000</a></span>
+        </div>
+        <div class="pillbar" style="margin-top:10px">
+          <span class="chip">TNR</span>
+          <span class="chip">Spay & Neuter</span>
+          <span class="chip">Foster Network</span>
+          <span class="chip">Adoption Events</span>
+          <span class="chip">Community Outreach</span>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://placekitten.com/900/550" alt="Rescued pet collage placeholder" />
+        <div class="muted" style="margin-top:.6rem">Replace this image with Sweet Lucy + Freckles collage or another rescue hero shot.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sneak Peek Banner -->
+  <div class="banner" id="events">
+    <div class="container">
+      <div>Silent Auction • <strong>November 16</strong> • Sneak Peeks dropping weekly!</div>
+      <a href="#auction">Preview items</a>
+    </div>
+  </div>
+
+  <!-- Adoptables -->
+  <section id="adopt">
+    <div class="container">
+      <h2>Adoptables</h2>
+      <p class="muted">These angels are looking for a forever home. Fill out our quick interest form and we’ll be in touch within 24 hours.</p>
+      <div class="grid-3" style="margin-top:1rem">
+        <div class="card stack">
+          <img src="https://placekitten.com/600/380" alt="Freckles placeholder" />
+          <strong>Freckles • ~6 months • Medium</strong>
+          <p class="muted">Goofy, gentle, loves kids. Up to date on shots. Meet and greet available!</p>
+          <a class="btn" href="#apply">Apply to Adopt</a>
+        </div>
+        <div class="card stack">
+          <img src="https://placekitten.com/601/380" alt="Lucy placeholder" />
+          <strong>Lucy • sweet miracle kitten</strong>
+          <p class="muted">Inside baby. Calming meow. Gets along with cats & even bunnies! Truly special.</p>
+          <a class="btn" href="#apply">Apply to Adopt</a>
+        </div>
+        <div class="card stack">
+          <img src="https://placekitten.com/602/380" alt="Adopt me placeholder" />
+          <strong>Your new best friend</strong>
+          <p class="muted">We rescue continually. If you don’t see a match today, join our interest list.</p>
+          <a class="btn" href="#apply">Join Interest List</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sponsor a Spay -->
+  <section id="sponsor" style="background:#fff;">
+    <div class="container">
+      <h2>Sponsor a Spay / Neuter</h2>
+      <p class="muted">Your gift prevents litters, reduces shelter crowding, and changes outcomes. Choose a one time sponsorship or a monthly pledge.</p>
+      <div class="grid-3" style="margin-top:1rem">
+        <div class="card stack">
+          <strong>One Time Sponsor</strong>
+          <ul class="list">
+            <li>$50 — vaccines & microchip</li>
+            <li>$100 — cat spay/neuter</li>
+            <li>$150 — dog spay/neuter</li>
+          </ul>
+          <a class="btn" href="#donate">Give Now</a>
+        </div>
+        <div class="card stack">
+          <strong>Monthly Hero</strong>
+          <ul class="list">
+            <li>$15/mo — colony cat care</li>
+            <li>$25/mo — TNR supplies</li>
+            <li>$50/mo — surgery fund</li>
+          </ul>
+          <a class="btn" href="#donate">Start Monthly</a>
+        </div>
+        <div class="card stack">
+          <strong>Corporate Partners</strong>
+          <p class="muted">Sponsor a clinic day or match donations. We’ll feature your logo on event banners and social posts.</p>
+          <a class="btn" href="#contact">Contact Us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Auction / Sneak Peeks -->
+  <section id="auction">
+    <div class="container">
+      <h2>Silent Auction — November 16</h2>
+      <p class="muted">Bid on curated gift sets and local experiences. All proceeds fund spay/neuter, vetting, and supplies for pups & kitties in need.</p>
+      <div class="grid-3" style="margin-top:1rem">
+        <div class="card stack">
+          <img src="https://placehold.co/600x380?text=Sneak+Peek+%231" alt="Sneak peek 1" />
+          <strong>Gift Set: Self Care Glow</strong>
+          <p class="muted">Retail value: <em>add value</em></p>
+        </div>
+        <div class="card stack">
+          <img src="https://placehold.co/600x380?text=Sneak+Peek+%232" alt="Sneak peek 2" />
+          <strong>Picnic Backpack for Two</strong>
+          <p class="muted">Retail value: <em>add value</em></p>
+        </div>
+        <div class="card stack">
+          <img src="https://placehold.co/600x380?text=Sneak+Peek+%233" alt="Sneak peek 3" />
+          <strong>Thrive Goodies (request pending)</strong>
+          <p class="muted">Retail value: <em>add value</em></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Volunteer -->
+  <section id="volunteer" style="background:#fff;">
+    <div class="container">
+      <h2>Volunteer With Us</h2>
+      <div class="grid-3" style="margin-top:1rem">
+        <div class="card stack">
+          <strong>Foster</strong>
+          <p class="muted">Short term or until adoption. We provide supplies, vetting, guidance, and a whole lot of gratitude.</p>
+          <a class="btn" href="#apply">Foster Interest</a>
+        </div>
+        <div class="card stack">
+          <strong>Event Helper</strong>
+          <p class="muted">Set up booths, share flyers, greet adopters, or be our auction hype team.</p>
+          <a class="btn" href="#apply">Sign Up</a>
+        </div>
+        <div class="card stack">
+          <strong>Delivery Drivers</strong>
+          <p class="muted">Help distribute flyers and supplies. Perfect for DoorDash/Uber folks who want to do good.</p>
+          <a class="btn" href="#apply">I Can Help</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Donate -->
+  <section id="donate">
+    <div class="container">
+      <h2>Donate</h2>
+      <p class="muted">100% of donations fuel rescue work. Choose the option that’s easiest for you.</p>
+      <div class="grid-3" style="margin-top:1rem">
+        <div class="card stack">
+          <strong>PayPal</strong>
+          <p class="muted">Add your PayPal link or QR below.</p>
+          <a class="btn" href="#" target="_blank" rel="noopener">Donate via PayPal</a>
+          <img src="https://placehold.co/260x260?text=PayPal+QR" alt="PayPal QR placeholder" style="margin-top:.6rem; border-radius:12px;"/>
+        </div>
+        <div class="card stack">
+          <strong>Amazon Wishlist</strong>
+          <p class="muted">Food, litter, crates, and more. Every item helps.</p>
+          <a class="btn" href="#" target="_blank" rel="noopener">Open Wishlist</a>
+        </div>
+        <div class="card stack">
+          <strong>Mail a Check</strong>
+          <p class="muted">Strayz Craze Animal Rescue<br/>PO Box — add address<br/>Temple, GA</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" style="background:#fff;">
+    <div class="container">
+      <h2>Contact</h2>
+      <div class="grid-3" style="margin-top:1rem">
+        <div class="card stack">
+          <strong>Email</strong>
+          <a href="mailto:hello@strayzcraze.org">hello@strayzcraze.org</a>
+          <span class="muted">(update to your real inbox)</span>
+        </div>
+        <div class="card stack">
+          <strong>Social</strong>
+          <p class="muted">Add your links:</p>
+          <a href="#" aria-label="Facebook">Facebook</a>
+          <a href="#" aria-label="Instagram">Instagram</a>
+          <a href="#" aria-label="TikTok">TikTok</a>
+        </div>
+        <div class="card stack">
+          <strong>Adoption / Foster Forms</strong>
+          <p class="muted">Link your Google Forms or website forms here.</p>
+          <a class="btn" href="#apply">Open Forms</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container foot-grid">
+      <div>
+        <strong>Strayz Craze Animal Rescue</strong><br>
+        Temple, GA • EIN: add-here • Nonprofit community rescue
+      </div>
+      <div style="text-align:right">
+        <span class="muted">Made with ❤️ by our volunteers.</span><br>
+        <small>© <span id="year"></span> Strayz Craze. All rights reserved.</small>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
